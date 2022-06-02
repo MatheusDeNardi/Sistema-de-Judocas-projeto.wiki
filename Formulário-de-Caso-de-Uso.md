@@ -1,3 +1,7 @@
+**Diagrama de Casos de Uso**
+
+![Diagrama de Casos de Uso](https://user-images.githubusercontent.com/60018539/171701922-dea7ac64-74b1-48aa-b659-c53de926fb61.png)
+
 **Formulário de Casos de Uso**
 
 |Caso de Uso|<h1>**E1 - Adicionar Aluno**</h1>|
