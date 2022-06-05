@@ -54,6 +54,10 @@
 | Buscar             | Pressionado                                         | Pressionado                                         | Pressionado                                                                                            | Pressionado                                                                                                   |
 | Pós Condição       | O Sistema confirma a atualização dos dados do Aluno | O Sistema confirma a atualização dos dados do Aluno | O Sistema informa que dados inválidos foram<br>fornecidos e solicita que os mesmos sejam<br>corrijidos | O Sistema informa que dados obrigatórios<br>não foram fornecidos e solicita que os<br>mesmos sejam fornecidos |
 | Resultados Obtidos | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                                                                          | Cadastro limpo e depois fechado                                                                               |
+
+| Pré-Condições do Roteiro                                                                                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Aluno cadastrado**:<br>Nome: Paulo Sérgio<br>Registro Cbj: 1010<br>CPF: 333.444.558-01<br>E-mail: ps@gmail.com<br>DataNasc: 17 de maio de 1921<br>RG: 52.181.732-7<br>Órgão Expedidor: SSP<br>Fone 1: 979590-921<br>Fone 2: 929390-922 |
 # Adicionar Professor
 
 ### Tabela de cenários baseada no Caso de Uso
@@ -63,3 +67,8 @@
 | Cenário 3 | Fluxo Principal | Fluxo Alternativo 7A   |
 | Cenário 4 | Fluxo Principal | Fluxo Alternativo 7B   |
 ### Tabela de Decisão
+
+
+| **Pré-Condições do Roteiro**                                                                                |
+| ------------------------------------------------------------------------------------------------------- |
+| Entidade cadastrado:<br>Nome: IEF<br>CNPJ: 03.777.708/0001-80<br>Tel 1: 2448-8865<br>Tel 2: 2342-0865 |
