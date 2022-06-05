@@ -34,6 +34,10 @@
 | Buscar             | Pressionado                                                                           | Pressionado                                                     |
 | Pós Condição       | o sistema retorna uma lista de possíveis alunos<br>que o Secretário estava procurando | O Sistema não encontrou nenhum Aluno<br>com os dados informados |
 | Resultados Obtidos | Alunos procurados encotrados.                                                         | Nenhum resultado.                                               |
+
+| Pré-Condições do Roteiro                                                                                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Aluno cadastrado**:<br>Nome: Paulo Sérgio<br>Registro Cbj: 1010<br>CPF: 333.444.558-01<br>E-mail: ps@gmail.com<br>DataNasc: 17 de maio de 1921<br>RG: 52.181.732-7<br>Órgão Expedidor: SSP<br>Fone 1: 979590-921<br>Fone 2: 929390-922 |
 # Atualizar Aluno
 
 ### Tabela de cenários baseada no Caso de Uso
