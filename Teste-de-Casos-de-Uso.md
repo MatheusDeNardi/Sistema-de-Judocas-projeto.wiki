@@ -177,7 +177,7 @@
 | orgão expe - SSP            |
 | fone1 - 40028922            |
 | fone2 - 44443333            |
-| entidade - academia1        | 
+| entidade - IEF              | 
 
 ### Tabela de Decisão
 | Tabela decisão baseada nos casos de uso |                                                 |                                                         |
@@ -225,7 +225,7 @@
 | orgão expe - SSP            |
 | fone1 - 40028922            |
 | fone2 - 44443333            |
-| entidade - academia1        |
+| entidade - IEF              |
 
 ### Tabela de Decisão
 
