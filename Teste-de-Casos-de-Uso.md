@@ -1,0 +1,61 @@
+# Adicionar Aluno
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                      |
+| --------- | --------------- | -------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6A |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6B |
+### Tabela de Decisão
+| ID Cenário:      | 1                                                                       | 2                                                                                                    | 3                                                                                                           |
+| ---------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Nome             | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Registro CBJ     | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| CPF              | Ok                                                                      | Invalido                                                                                             | Não Preenchido                                                                                              |
+| E-mail           | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Data Nascimento  | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| RG               | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Orgão Expedidor  | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Fone 1           | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Fone 2           | Ok                                                                      | Ok                                                                                                   | Ok                                                                                                          |
+| Cadastrar        | Pressionado                                                             | Pressionado                                                                                          | Pressionado                                                                                                 |
+| Pós Condição     | O Sistema confirma a filiação do Aluno<br>e fornece o número de filiado | O Sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos; | O Sistema informa que dados obrigatórios não foram<br>fornecidos e solicita que os mesmos sejam fornecidos; |
+| Resultado Obtido | "Aluno cadastrado com Sucesso"                                          | "Aluno cadastrado com Sucesso"                                                                       | "Aluno cadastrado com Sucesso"                                                                              |
+# Buscar Aluno
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                      |
+| --------- | --------------- | -------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4A |
+### Tabela de Decisão
+| ID Cenário:        | 1                                                                                     | 2                                                               |
+| ------------------ | ------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| Registro FPIJ      | Válido                                                                                | Invalido                                                        |
+| Nome               | Válido                                                                                | Invalido                                                        |
+| Buscar             | Pressionado                                                                           | Pressionado                                                     |
+| Pós Condição       | o sistema retorna uma lista de possíveis alunos<br>que o Secretário estava procurando | O Sistema não encontrou nenhum Aluno<br>com os dados informados |
+| Resultados Obtidos | Alunos procurados encotrados.                                                         | Nenhum resultado.                                               |
+# Atualizar Aluno
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                      |
+| --------- | --------------- | -------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3A |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6A |
+| Cenário 4 | Fluxo Principal | Fluxo Alternativo 6B |
+### Tabela de Decisão
+| ID Cenário:        | 1                                                   | 2                                                   | 3                                                                                                      | 4                                                                                                             |
+| ------------------ | --------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| Registro FPIJ      | Válido                                              | Invalido                                            | Válido                                                                                                 | Válido                                                                                                        |
+| Nome               | Válido                                              | Válido                                              | Invalido                                                                                               | Invalido                                                                                                      |
+| Buscar             | Pressionado                                         | Pressionado                                         | Pressionado                                                                                            | Pressionado                                                                                                   |
+| Pós Condição       | O Sistema confirma a atualização dos dados do Aluno | O Sistema confirma a atualização dos dados do Aluno | O Sistema informa que dados inválidos foram<br>fornecidos e solicita que os mesmos sejam<br>corrijidos | O Sistema informa que dados obrigatórios<br>não foram fornecidos e solicita que os<br>mesmos sejam fornecidos |
+| Resultados Obtidos | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                                                                          | Cadastro limpo e depois fechado                                                                               |
+# Adicionar Professor
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                        |
+| --------- | --------------- | ---------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.4A |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 7A   |
+| Cenário 4 | Fluxo Principal | Fluxo Alternativo 7B   |
+### Tabela de Decisão
