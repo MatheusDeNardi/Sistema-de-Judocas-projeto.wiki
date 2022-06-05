@@ -35,7 +35,7 @@
 | c.       | Clicar no botão Cadastrar                                                                                        |
 | d.       | Verificar se o sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos |
 
-| Coluna 2 |                                                                                                                         |
+| Coluna 3 |                                                                                                                         |
 | -------- | ----------------------------------------------------------------------------------------------------------------------- |
 | a.       | Seleciona a opção “Cadastrar Aluno”                                                                                     |
 | b.       | Não preencher dados obrigatórios                                                                                        |
