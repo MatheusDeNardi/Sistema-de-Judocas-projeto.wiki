@@ -132,3 +132,219 @@
 | **Pré-Condições do Roteiro**                                                                                |
 | ------------------------------------------------------------------------------------------------------- |
 | Entidade cadastrado:<br>Nome: IEF<br>CNPJ: 03.777.708/0001-80<br>Tel 1: 2448-8865<br>Tel 2: 2342-0865 |
+
+# Buscar professor
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                       |
+| --------- | --------------- | --------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo alternativo 4.a |
+
+### Pré-Condição do Roteiro
+| Pré-condição do roteiro     |
+| --------------------------- |
+| professor cadastrado        |
+| nome - cleiton silva        |
+| Registrocbj - 1234X         |
+| cpf - 111.222.333-45        |
+| email - Cleiton@gmail.com   |
+| data nasc - 02 maio de 1990 |
+| rg - 99.888.777-6           |
+| orgão expe - SSP            |
+| fone1 - 40028922            |
+| fone2 - 44443333            |
+| entidade - academia1        | 
+
+### Tabela de Decisão
+| Tabela decisão baseada nos casos de uso |                                                 |                                                         |
+| --------------------------------------- | ----------------------------------------------- | ------------------------------------------------------- |
+| id cenario                              | 1                                               | 2                                                       |
+| nome                                    | válido                                          | válido                                                  |
+| registro FPIJ                           | inválido                                        | inválido                                                |
+| Buscar                                  | válido                                          | válido                                                  |
+| pós condição                            | sistema retorna a lista de professores esperada | sistema informa que<br> nenhum professor foi encontrado |
+| resultados obtidos                      | segue a pós condição.                           | sistema volta a lista vazia                             
+
+### Roteiro de Testes
+
+| roteiro coluna 1                         | roteiro coluna 2                        |
+| ---------------------------------------- | --------------------------------------- |
+| pré-condições atendidas                  | pré-condições atendidas                 |
+| estar na tela main do sistema            | estar na tela main do sistema           |
+| selecionar no menu "Buscar professor"    | selecionar no menu "Buscar professor"   |
+| registro FPIJ recebe ""                  | registro FPIJ recebe ""                 |
+| digtar nome do professor "Cleiton Silva" | digtar nome do professor "Maria Santos" |
+| precionar botão buscar                   | precionar botão buscar                  |
+| Verificar retorno                        | Verificar retorno                       |
+
+# Atualizar professor
+
+### Tabela de cenários baseada no Caso de Uso
+
+| Cenário 1 | Fluxo Principal |                       |
+| --------- | --------------- | --------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo alternativo 3.a |
+| Cenário 3 | Fluxo Principal | Fluxo alternativo 6.a |
+| Cenário 4 | Fluxo Principal | Fluxo alternativo 6.b |
+
+### Pré-Condição do Roteiro
+
+| Pré-condição do roteiro     |
+| --------------------------- |
+| professor cadastrado        |
+| nome - cleiton silva        |
+| Registrocbj - 1234X         |
+| cpf - 111.222.333-45        |
+| email - Cleiton@gmail.com   |
+| data nasc - 02 maio de 1990 |
+| rg - 99.888.777-6           |
+| orgão expe - SSP            |
+| fone1 - 40028922            |
+| fone2 - 44443333            |
+| entidade - academia1        |
+
+### Tabela de Decisão
+
+| Tabela decisão baseada nos casos de uso |                                                                                   |                                                                |                                                                                   |                                                                                   |
+| --------------------------------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| id cenario                              | 1                                                                                 | 2                                                              | 3                                                                                 | 4                                                                                 |
+| nome                                    | inválido                                                                          | válido                                                         | inválido                                                                          | inválido                                                                          |
+| registro FPIJ                           | válido                                                                            | inválido                                                       | válido                                                                            | válido                                                                            |
+| Buscar                                  | válido                                                                            | válido                                                         | válido                                                                            | válido                                                                            |
+| pós condição                            | Mensagem de confimação de<br>atualização de dados do professor                    | Mensagem de confimação de<br>atualização de dados do professor | Sistema alerta que dados<br> são inválidos                                        | Aba de cadastro fecha                                                             |
+| resultados obitidos                     | No passo 'registro FPIJ recebe "1"' o sistema falha e não segue<br>com o esperado | segue a pós condição                                           | No passo 'registro FPIJ recebe "1"' o sistema falha e não segue<br>com o esperado | No passo 'registro FPIJ recebe "1"' o sistema falha e não segue<br>com o esperado |
+
+### Roteiro de Testes
+
+| roteiro coluna 1                                    | roteiro coluna 2                                    | roteiro coluna 3                                | roteiro coluna 4                                    |
+| --------------------------------------------------- | --------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| pré-condições atendidas                             | pré-condições atendidas                             | pré-condições atendidas                         | pré-condições atendidas                             |
+| estar na tela main do sistema                       | estar na tela main do sistema                       | estar na tela main do sistema                   | estar na tela main do sistema                       |
+| selecionar no menu "Atualizar Professor"            | selecionar no menu "Atualizar Professor"            | selecionar no menu "Atualizar Professor"        | selecionar no menu "Atualizar Professor"            |
+| registro FPIJ recebe "1"                            | registro FPIJ recebe ""                             | registro FPIJ recebe "1"                        | registro FPIJ recebe "1"                            |
+| deixar nome do professor ""                         | digtar nome do professor "Maria Santos"             | deixar nome do professor ""                     | deixar nome do professor ""                         |
+| precionar botão buscar                              | precionar botão buscar                              | precionar botão buscar                          | precionar botão buscar                              |
+| Verificar retorno se tem o CLEITON SILVA            | Verificar retorno se tem o CLEITON SILVA            | Verificar retorno se tem o CLEITON SILVA        | Verificar retorno se tem o CLEITON SILVA            |
+| clicar no CLEITON SILVA                             | clicar no CLEITON SILVA                             | clicar no CLEITON SILVA                         | clicar no CLEITON SILVA                             |
+| Alterar nome da rua para "rua janeiro"              | Alterar fone 2 para 88993322                        | Alterar nome da rua incorretamente<br>"@#$RU23" | deixar todos os campos vazios                       |
+| Alterar numero para 123                             | clicar em atualizar                                 | Alterar numero incorretamente "$$$"             | clicar em atualizar                                 |
+| Bairro para "centro"                                | verificar se a mensagem de confirmação<br> apareceu | clicar em atualizar                             | verificar se a mensagem de confirmação<br> apareceu |
+| clicar em atualizar                                 |                                                     | verificar se a mensagem de erro<br> apareceu    |                                                     |
+| verificar se a mensagem de confirmação<br> apareceu |                                                     |                                                 |                                                     |
+
+# Adicionar Entidade
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                       |
+| --------- | --------------- | --------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo alternativo 5.a |
+| Cenário 3 | Fluxo Principal | Fluxo alternativo 5.b |
+
+### Pré-Condição do Roteiro
+
+| Pré-condição do roteiro   |
+| ------------------------- |
+| Entidade cadastrado       |
+| nome -  IEF               |
+| CNPJ - 03.777.708/0001-80 |
+| Tel 1 - 24488865          |
+| Tel 2- 23420865           |
+
+### Tabela de Decisão
+
+| Tabela decisão baseada nos casos de uso |                                                   |                                            |                                                              |
+| --------------------------------------- | ------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------ |
+| id cenario                              | 1                                                 | 2                                          | 3                                                            |
+| Entidade                                | válido                                            | inválido                                   | inválido                                                     |
+| CNJP                                    | válido                                            | inválido                                   | inválido                                                     |
+| Tel 1                                   | válido                                            | válido                                     | inválido                                                     |
+| Tel 2                                   | válido                                            | válido                                     | inválido                                                     |
+| Cadastrar                               | válido                                            | válido                                     | válido                                                       |
+| pós condição                            | Mensagem de confimação de<br>cadastro de entidade | Sistema alerta que dados<br> são inválidos | Sistema alerta que dados<br>obrigatórios não foram atendidos |
+| resultados obitidos                     | segue a pós condição                              | Confirma cadastro<br>mesmo incorretamente  | Confirma cadastro<br>mesmo incorretamente                    |
+
+### Roteiro de Testes
+| roteiro coluna 1                                    | roteiro coluna 2                             | roteiro coluna 3                             |
+| --------------------------------------------------- | -------------------------------------------- | -------------------------------------------- |
+| estar na tela main do sistema                       | estar na tela main do sistema                | estar na tela main do sistema                |
+| selecionar no menu "Cadastrar entidade"             | selecionar no menu "Cadastrar entidade"      | selecionar no menu "Cadastrar entidade"      |
+| digitar nome - IEF                                  | digitar nome - 40028922                      | digitar nome - ""                            |
+| digitar CNPJ - 03.777.708/0001-80                   | digitar CNPJ - $#%@¨¨¨¨                      | digitar CNPJ - ""                            |
+| digitar Tel 1 - 24488865                            | digitar Tel 1 - 24488865                     | digitar Tel 1 - ""                           |
+| digitar Tel 1 - 23420865                            | digitar Tel 1 - 23420865                     | digitar Tel 1 - ""                           |
+| clicar em cadastrar                                 | clicar em cadastrar                          | clicar em cadastrar                          |
+| verificar se a mensagem de confirmação<br> apareceu | verificar se a mensagem de erro<br> apareceu | verificar se a mensagem de erro<br> apareceu |
+
+
+# Buscar Entidade
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                       |
+| --------- | --------------- | --------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo alternativo 4.a |
+
+### Pré-Condição do Roteiro
+| Pré-condição do roteiro   |
+| ------------------------- |
+| Entidade cadastrado       |
+| nome -  IEF               |
+| CNPJ - 03.777.708/0001-80 |
+| Tel 1 - 24488865          |
+| Tel 2- 23420865           |
+
+### Tabela de Decisão
+| Tabela decisão baseada nos casos de uso |                                               |                                                         |
+| --------------------------------------- | --------------------------------------------- | ------------------------------------------------------- |
+| id cenario                              | 1                                             | 2                                                       |
+| nome                                    | válido                                        | inválido                                                |
+| Buscar                                  | válido                                        | válido                                                  |
+| pós condição                            | sistema retorna a lista de entidades esperada | sistema informa que<br> nenhuma entidade foi encontrada |
+| resultados obtidos                      | segue a pós condição.                         | sistema volta a lista vazia                             |
+
+### Roteiro de Testes
+
+| roteiro coluna 1                     | roteiro coluna 2                     |
+| ------------------------------------ | ------------------------------------ |
+| pré-condições atendidas              | pré-condições atendidas              |
+| estar na tela main do sistema        | estar na tela main do sistema        |
+| selecionar no menu "Buscar Entidade" | selecionar no menu "Buscar Entidade" |
+| digtar nome do Entidade "IEF"        | digtar nome do Entidade "FEI"        |
+| precionar botão buscar               | precionar botão buscar               |
+| Verificar retorno positivo           | Verificar retorno negativo           |
+
+# Atualizar entidade
+
+### Tabela de cenários baseada no Caso de Uso
+| Cenário 1 | Fluxo Principal |                       |
+| --------- | --------------- | --------------------- |
+| Cenário 2 | Fluxo Principal | Fluxo alternativo 6.a |
+| Cenário 3 | Fluxo Principal | Fluxo alternativo 6.b |
+
+### Pré-Condição do Roteiro
+| Pré-condição do roteiro   |
+| ------------------------- |
+| Entidade cadastrado       |
+| nome -  IEF               |
+| CNPJ - 03.777.708/0001-80 |
+| Tel 1 - 24488865          |
+| Tel 2- 23420865           |
+
+### Tabela de Decisão
+| Tabela decisão baseada nos casos de uso |                                                      |                                                      |                                                              |
+| --------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------ |
+| id cenario                              | 1                                                    | 2                                                    | 3                                                            |
+| Entidade                                | válido                                               | válido                                               | válido                                                       |
+| Cadastrar                               | válido                                               | válido                                               | válido                                                       |
+| pós condição                            | Mensagem de confimação de<br>atualização de entidade | Mensagem de confimação de<br>atualização de entidade | Sistema alerta que dados<br>obrigatórios não foram atendidos |
+| resultados obitidos                     | segue a pós condição                                 | segue a pós condição                                 | Confirma cadastro<br>mesmo incorretamente                    |
+### Roteiro de Testes
+| roteiro coluna 1                        | roteiro coluna 2                        | roteiro coluna 3                        |
+| --------------------------------------- | --------------------------------------- | --------------------------------------- |
+| pré-condições atendidas                 | pré-condições atendidas                 | pré-condições atendidas                 |
+| estar na tela main do sistema           | estar na tela main do sistema           | estar na tela main do sistema           |
+| selecionar no menu "Atualizar Entidade" | selecionar no menu "Atualizar Entidade" | selecionar no menu "Atualizar Entidade" |
+| digtar nome do Entidade "IEF"           | digtar nome do Entidade "IEF"           | digtar nome do Entidade "IEF"           |
+| clica em entidade "IEF"                 | clica em entidade "IEF"                 | clica em entidade "IEF"                 |
+| atualiza tel 1 - 40028922               | atualiza CNPJ - $$$$                    | deixa CNPJ - Tel1 e tel2 vazios ""      |
+| preciona botão aualizar                 | preciona botão aualizar                 | preciona botão aualizar                 |
+| Verificar retorno positivo              | Verificar retorno negativo              | Verificar retorno negativo              |
