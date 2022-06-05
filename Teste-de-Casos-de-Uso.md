@@ -21,7 +21,19 @@
 | Pós Condição     | O Sistema confirma a filiação do Aluno<br>e fornece o número de filiado | O Sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos; | O Sistema informa que dados obrigatórios não foram<br>fornecidos e solicita que os mesmos sejam fornecidos; |
 | Resultado Obtido | "Aluno cadastrado com Sucesso"                                          | "Aluno cadastrado com Sucesso"                                                                       | "Aluno cadastrado com Sucesso"                                                                              |
 ### Roteiro de Testes
+| Coluna 1 |                                                                     |
+| -------- | ------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Cadastrar Aluno”                                 |
+| b.       | Inserir dados validos em todos os campos                            |
+| c.       | Clicar no botão Cadastrar                                           |
+| d.       | Verificar a filiação do Aluno e o fornecimento do número de filiado |
 
+| Coluna 2 |                                                                                                                  |
+| -------- | ---------------------------------------------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Cadastrar Aluno”                                                                              |
+| b.       | Inserir dados invalido em alguns os campos                                                                       |
+| c.       | Clicar no botão Cadastrar                                                                                        |
+| d.       | Verificar se o sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos |
 # Buscar Aluno
 
 ### Tabela de cenários baseada no Caso de Uso
