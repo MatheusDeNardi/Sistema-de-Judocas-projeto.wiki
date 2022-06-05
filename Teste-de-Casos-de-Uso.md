@@ -55,6 +55,20 @@
 | Buscar             | Pressionado                                                                           | Pressionado                                                     |
 | Pós Condição       | o sistema retorna uma lista de possíveis alunos<br>que o Secretário estava procurando | O Sistema não encontrou nenhum Aluno<br>com os dados informados |
 | Resultados Obtidos | Alunos procurados encotrados.                                                         | Nenhum resultado.                                               |
+### Roteiro de Testes
+| Coluna 1 |                                                                                                    |
+| -------- | -------------------------------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Buscar Aluno”                                                                   |
+| b.       | Preencher os dados                                                                                 |
+| c.       | Clicar no botão Buscar                                                                             |
+| d.       | Verificar se o sistema retorna uma lista de possíveis alunos<br>que o Secretário estava procurando |
+
+| Coluna 2 |                                                                               |
+| -------- | ----------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Buscar Aluno”                                              |
+| b.       | Preencher os dados incorretamente                                             |
+| c.       | Clicar no botão Buscar                                                        |
+| d.       | Verificar se o sistema não encontrou nenhum Aluno<br>com os dados informados  |
 
 | Pré-Condições do Roteiro                                                                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
