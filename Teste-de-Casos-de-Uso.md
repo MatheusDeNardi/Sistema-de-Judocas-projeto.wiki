@@ -20,6 +20,8 @@
 | Cadastrar        | Pressionado                                                             | Pressionado                                                                                          | Pressionado                                                                                                 |
 | Pós Condição     | O Sistema confirma a filiação do Aluno<br>e fornece o número de filiado | O Sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos; | O Sistema informa que dados obrigatórios não foram<br>fornecidos e solicita que os mesmos sejam fornecidos; |
 | Resultado Obtido | "Aluno cadastrado com Sucesso"                                          | "Aluno cadastrado com Sucesso"                                                                       | "Aluno cadastrado com Sucesso"                                                                              |
+### Roteiro de Testes
+
 # Buscar Aluno
 
 ### Tabela de cenários baseada no Caso de Uso
