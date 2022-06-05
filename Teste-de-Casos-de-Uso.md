@@ -34,6 +34,13 @@
 | b.       | Inserir dados invalido em alguns os campos                                                                       |
 | c.       | Clicar no botão Cadastrar                                                                                        |
 | d.       | Verificar se o sistema informa que dados inválidos foram fornecidos e<br>solicita que os mesmos sejam corrijidos |
+
+| Coluna 2 |                                                                                                                         |
+| -------- | ----------------------------------------------------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Cadastrar Aluno”                                                                                     |
+| b.       | Não preencher dados obrigatórios                                                                                        |
+| c.       | Clicar no botão Cadastrar                                                                                               |
+| d.       | Verificar se o sistema informa que dados obrigatórios não foram<br>fornecidos e solicita que os mesmos sejam fornecidos |
 # Buscar Aluno
 
 ### Tabela de cenários baseada no Caso de Uso
