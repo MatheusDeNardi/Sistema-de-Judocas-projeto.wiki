@@ -89,6 +89,31 @@
 | Buscar             | Pressionado                                         | Pressionado                                         | Pressionado                                                                                            | Pressionado                                                                                                   |
 | Pós Condição       | O Sistema confirma a atualização dos dados do Aluno | O Sistema confirma a atualização dos dados do Aluno | O Sistema informa que dados inválidos foram<br>fornecidos e solicita que os mesmos sejam<br>corrijidos | O Sistema informa que dados obrigatórios<br>não foram fornecidos e solicita que os<br>mesmos sejam fornecidos |
 | Resultados Obtidos | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                       | "Aluno alterado com sucesso."                                                                          | Cadastro limpo e depois fechado                                                                               |
+### Roteiro de Testes
+| Coluna 1 |                                                                  |
+| -------- | ---------------------------------------------------------------- |
+| a.       | Seleciona a opção “Atualizar Aluno”                              |
+| b.       | Preencher os dados corretamente                                  |
+| c.       | Clicar no botão Buscar                                           |
+| d.       | Selecionar o aluno                                               |
+| e.       | Atualizar os dados do aluno                                      |
+| f.       | Verificar se o sistema confirma a atualização dos dados do Aluno |
+
+| Coluna 2 |                                                                  |
+| -------- | ---------------------------------------------------------------- |
+| a.       | Seleciona a opção “Atualizar Aluno”                              |
+| b.       | Preencher somente o nome                                         |
+| c.       | Clicar no botão Buscar                                           |
+| d.       | Selecionar o aluno                                               |
+| e.       | Atualizar os dados do aluno                                      |
+| f.       | Verificar se o sistema confirma a atualização dos dados do Aluno |
+
+| Coluna 3 |                                                                                                                     |
+| -------- | ------------------------------------------------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Atualizar Aluno”                                                                                 |
+| b.       | Preencher com dados inválidos                                                                                       |
+| c.       | Clicar no botão Buscar                                                                                              |
+| d.       | Verificar se o sistema informa que dados inválidos foram<br>fornecidos e solicita que os mesmos sejam<br>corrijidos |
 
 | Pré-Condições do Roteiro                                                                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
