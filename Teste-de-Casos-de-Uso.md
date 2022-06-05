@@ -155,7 +155,19 @@
 | ------------------------------------------------------------------------------------------------------- |
 | Entidade cadastrado:<br>Nome: IEF<br>CNPJ: 03.777.708/0001-80<br>Tel 1: 2448-8865<br>Tel 2: 2342-0865 |
 ### Roteiro de Testes
+| Coluna 1 |                                                    |
+| -------- | -------------------------------------------------- |
+| a.       | Seleciona a opção “Adicionar Professor”            |
+| b.       | Preencher dados corretamentes                      |
+| c.       | Clicar no botão cadastrar                          |
+| d.       | Verificar se o sistema emite a carteira de filiado |
 
+| Coluna 2 |                                                    |
+| -------- | -------------------------------------------------- |
+| a.       | Seleciona a opção “Adicionar Professor”            |
+| b.       | Preencher dados corretamentes                      |
+| c.       | Clicar no botão cadastrar                          |
+| d.       | Verificar se o sistema mostra os professores       |
 
 # Buscar professor
 
