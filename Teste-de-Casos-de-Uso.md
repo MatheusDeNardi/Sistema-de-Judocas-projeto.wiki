@@ -115,6 +115,13 @@
 | c.       | Clicar no botão Buscar                                                                                              |
 | d.       | Verificar se o sistema informa que dados inválidos foram<br>fornecidos e solicita que os mesmos sejam<br>corrijidos |
 
+| Coluna 4 |                                                                                                                            |
+| -------- | -------------------------------------------------------------------------------------------------------------------------- |
+| a.       | Seleciona a opção “Atualizar Aluno”                                                                                        |
+| b.       | Não preencher dados obrigatórios                                                                                           |
+| c.       | Clicar no botão Buscar                                                                                                     |
+| d.       | Verificar se o sistema informa que dados obrigatórios<br>não foram fornecidos e solicita que os<br>mesmos sejam fornecidos |
+
 | Pré-Condições do Roteiro                                                                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Aluno cadastrado**:<br>Nome: Paulo Sérgio<br>Registro Cbj: 1010<br>CPF: 333.444.558-01<br>E-mail: ps@gmail.com<br>DataNasc: 17 de maio de 1921<br>RG: 52.181.732-7<br>Órgão Expedidor: SSP<br>Fone 1: 979590-921<br>Fone 2: 929390-922 |
@@ -127,11 +134,28 @@
 | Cenário 3 | Fluxo Principal | Fluxo Alternativo 7A   |
 | Cenário 4 | Fluxo Principal | Fluxo Alternativo 7B   |
 ### Tabela de Decisão
-
+| Id cenário            | 1                                              | 2                               | 3                                                                                                 | 4                                                                                                       |
+| --------------------- | ---------------------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Nome                  | Ok                                             | Ok                              | Ok                                                                                                | Inválido                                                                                                |
+| Registro Cbj          | Ok                                             | Ok                              | Ok                                                                                                | Inválido                                                                                                |
+| CPF                   | Ok                                             |                                 | Ok                                                                                                | Inválido                                                                                                |
+| E-mail                | Ok                                             | Ok                              | Ok                                                                                                | Ok                                                                                                      |
+| Data de Nascimento    | Ok                                             | Ok                              | Ok                                                                                                | Ok                                                                                                      |
+| RG                    | Ok                                             |                                 | Inválido                                                                                          | Ok                                                                                                      |
+| Órgão Expedidor       | Ok                                             |                                 | Ok                                                                                                | Ok                                                                                                      |
+| Fone 1                | Ok                                             |                                 | Ok                                                                                                | Ok                                                                                                      |
+| Fone 2                | Ok                                             |                                 | Ok                                                                                                | Ok                                                                                                      |
+| Entidades             | Ok                                             | Ok                              | Ok                                                                                                | Ok                                                                                                      |
+| Botão Cadastrar       | Pressionado                                    |                                 | Pressionado                                                                                       | Pressionado                                                                                             |
+| Botão Cancelar        |                                                |                                 | \-                                                                                                | \-                                                                                                      |
+| Pós Condição Esperada | O sistema emite a carteira de filiado          | O sistema mostra os professores | O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; | O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos |
+| Resultado Observado   | Mensagem "Professor cadastrado com<br>sucesso" | O sistema mostra os professores | Mensagem "Professor cadastrado com sucesso"                                                       | Mensagem "Professor cadastrado com<br>sucesso"                                                          |
 
 | **Pré-Condições do Roteiro**                                                                                |
 | ------------------------------------------------------------------------------------------------------- |
 | Entidade cadastrado:<br>Nome: IEF<br>CNPJ: 03.777.708/0001-80<br>Tel 1: 2448-8865<br>Tel 2: 2342-0865 |
+### Roteiro de Testes
+
 
 # Buscar professor
 
