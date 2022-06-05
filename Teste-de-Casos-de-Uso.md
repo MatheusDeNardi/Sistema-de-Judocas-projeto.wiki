@@ -166,8 +166,29 @@
 | -------- | -------------------------------------------------- |
 | a.       | Seleciona a opção “Adicionar Professor”            |
 | b.       | Preencher dados corretamentes                      |
-| c.       | Clicar no botão cadastrar                          |
+| c.       | Clicar no botão buscar                             |
 | d.       | Verificar se o sistema mostra os professores       |
+
+| Coluna 3 |                                                    |
+| -------- | -------------------------------------------------- |
+| a.       | Seleciona a opção “Adicionar Professor”            |
+| b.       | Preencher dados incorretamente                     |
+| c.       | Clicar no botão buscar                             |
+| d.       | Verificar se o sistema não mostra os professores   |
+
+| Coluna 3 |                                                    |
+| -------- | -------------------------------------------------- |
+| a.       | Seleciona a opção “Adicionar Professor”            |
+| b.       | Preencher dados incorretamente                     |
+| c.       | Clicar no botão buscar                             |
+| d.       | Verificar se o sistema não mostra os professores   |
+
+| Coluna 4 |                                                    |
+| -------- | -------------------------------------------------- |
+| a.       | Seleciona a opção “Adicionar Professor”            |
+| b.       | Preencher dados incorretamente                     |
+| c.       | Clicar no botão buscar                             |
+| d.       | Verificar se o sistema informa que dados<br>obrigatórios não foram fornecidos e<br>solicita que os mesmos sejam fornecidos   |
 
 # Buscar professor
 
